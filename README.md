@@ -26,6 +26,7 @@ Across this work I improved overall performance scores by about 25% through code
 
 | Project | What it is | Built with |
 |---|---|---|
+| [Pigeonhole](https://github.com/samadiftikhar/pigeonhole-chat) | Offline-first group chat: write without a connection and messages send once, in order | Next.js, TypeScript, WebSocket, IndexedDB, Vitest, Playwright |
 | [Social Feed: frontend](https://github.com/samadiftikhar/reeltimefeedapp) | Social feed with sign-in, image posts and live-update handling | React, TanStack Query, Zustand, Socket.IO client, MUI |
 | [Mini Dashboard](https://github.com/samadiftikhar/miniDashboard) | Product dashboard with search, sorting and dark mode | React, TypeScript, Redux Toolkit, MUI |
 
