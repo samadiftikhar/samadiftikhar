@@ -2,7 +2,7 @@
 
 **Senior Frontend Engineer** · React.js · Next.js · TypeScript
 
-Lahore, Pakistan · [LinkedIn](https://www.linkedin.com/in/abdulsamad-frontend) · [samadiftikhar27@gmail.com](mailto:samadiftikhar27@gmail.com)
+Lahore, Pakistan · [Portfolio](https://abdulsamadiftikhar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdulsamad-frontend) · [samadiftikhar27@gmail.com](mailto:samadiftikhar27@gmail.com)
 
 I build web applications for SaaS and e-commerce products, and have done so for more than 7 years. I currently lead frontend development at CyberMart, where I work on real-time messaging, frontend architecture and performance.
 
